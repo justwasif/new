@@ -37,7 +37,14 @@ int main(){
     
 }
 int main(){
-    float d;
-    cout<<"entre the no"
+    float v,u,a,s;
+    cout<<"entre the no";
+    cin>>v;
+    cout<<"u";
+    cin>>u;
+    cout<<"a";
+    cin>>a;
+    s=(pow(v,2)-(u*u))/(2*a);
+    cout<<"dis "<<s;
 }
     
